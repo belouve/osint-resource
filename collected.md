@@ -47,6 +47,7 @@ It may also be in [this Resource Dump I made over here](https://github.com/belou
 5.  [Maigret - Collect a dossier on a person by username from thousands of sites](https://github.com/ToR-0/maigret)
 6.  [Google Sheets query tool](https://github.com/oryon-osint/querytool)
 7.  Monitor geotagged social media from multiple platforms in real time [Pushpin-web](https://github.com/DakotaNelson/pushpin-web)  
+8.  [UserSearch](https://usersearch.com/) - Research usernames, email addresses and phone numbers across public and premium data sources integrated in one platform. Some username searches need no account; full access requires an account, and premium data is paid.
 
 **Challenges**
 
